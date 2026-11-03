@@ -2,7 +2,7 @@
 
 namespace WitcherTrials;
 
-public class WitcherUtilities
+public static class WitcherUtilities
 {
     public static void HediffCleanup(Pawn pawn)
     {

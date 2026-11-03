@@ -4,7 +4,7 @@ using Verse;
 namespace WitcherTrials;
 
 [HarmonyPatch(typeof(DamageDef), nameof(DamageDef.ExternalViolenceFor), typeof(Thing))]
-public class DamageDef_ExternalViolenceFor
+public static class DamageDef_ExternalViolenceFor
 {
     public static void Postfix(Thing thing, DamageDef __instance, ref bool __result)
     {

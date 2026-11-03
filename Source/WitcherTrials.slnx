@@ -3,4 +3,22 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="WitcherTrials/WitcherTrials.csproj" />
+  <Folder Name="/.github/">
+    <File Path="../.github/copilot-instructions.md" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/">
+    <File Path="../1.7/Defs/DamageDefs.xml" />
+    <File Path="../1.7/Defs/HandPositions.xml" />
+    <File Path="../1.7/Defs/HediffDefs.xml" />
+    <File Path="../1.7/Defs/RecipeDefs.xml" />
+    <File Path="../1.7/Defs/ResearchDefs.xml" />
+    <File Path="../1.7/Defs/ThingDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/CSL_Patch.xml" />
+    <File Path="../1.7/Patches/MonsterPatch.xml" />
+  </Folder>
 </Solution>

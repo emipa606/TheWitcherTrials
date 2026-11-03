@@ -9,12 +9,9 @@ public class RecipeSurgery_Grasses : Recipe_Surgery
     public override void ApplyOnPawn(Pawn pawn, BodyPartRecord part, Pawn billDoer, List<Thing> ingredients,
         Bill bill)
     {
-        if (billDoer != null)
+        if (billDoer != null && CheckSurgeryFail(billDoer, pawn, ingredients, part, bill))
         {
-            if (CheckSurgeryFail(billDoer, pawn, ingredients, part, bill))
-            {
-                return;
-            }
+            return;
         }
 
         //Cleanup any witcher 'Hediff's
